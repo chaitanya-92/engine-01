@@ -94,7 +94,7 @@ export const Modal = ({ exp, onClose }: Props) => {
 
               <p className="text-sm text-retro-gray dark:text-retro-paper/70">
                 {isExperience(exp)
-                  ? `${exp.company} · ${exp.type}`
+                  ? [exp.company, exp.type].filter(Boolean).join(' · ')
                   : exp.description}
               </p>
             </div>
