@@ -26,8 +26,8 @@ export default function Projects() {
         <h2 className="text-2xl font-semibold mb-2">Projects</h2>
 
         <p className="text-retro-gray dark:text-retro-paper/60 mb-6 max-w-2xl">
-          A selection of projects spanning AI, accessibility, collaboration,
-          and healthcare systems.
+          Selected projects across AI, full-stack development, product workflows,
+          developer tooling and Android security.
         </p>
 
         {/* Tabs */}
@@ -71,6 +71,7 @@ export default function Projects() {
                 </div>
 
                 <div className="flex items-center gap-2">
+                  {project.live && (
                   <a
                     href={project.live}
                     target="_blank"
@@ -84,7 +85,9 @@ export default function Projects() {
                   >
                     Live <ExternalLinkIcon className="w-3 h-3" />
                   </a>
+                  )}
 
+                  {project.github && (
                   <a
                     href={project.github}
                     target="_blank"
@@ -100,6 +103,7 @@ export default function Projects() {
                     <GitHubIcon className="w-3 h-3" />
                     GitHub
                   </a>
+                  )}
                 </div>
               </div>
 
