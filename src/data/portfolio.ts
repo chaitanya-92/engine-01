@@ -117,8 +117,7 @@ export const experiences: Experience[] = [
   },
   {
     company: 'St. Fox Consultancy',
-    role: 'AI Engineer',
-    type: 'Full-time',
+    role: 'Full Stack + AI Engineer',
     duration: 'Sep 2025 — Jan 2026',
     achievements: [
       'Developed full-stack features using React.js and Node.js for data-driven web applications, focusing on clean UI, reusable components, and scalable frontend architecture.',
@@ -189,6 +188,51 @@ export const socialLinks: SocialLink[] = [
 const TEMP_LINK = 'https://github.com/chaitanya-92';
 
 export const projects: Project[] = [
+  {
+    title: "Munnicato",
+    subtitle: "AI-powered Communication Practice Studio",
+    description: "A communication practice platform for recording, reviewing and improving speaking skills, with private media storage and AI-assisted feedback.",
+    highlights: [
+      "Video and audio-only practice sessions with playback and self-review",
+      "AI-assisted transcript feedback and progress insights",
+      "Private Google Drive media storage and Google OAuth sign-in",
+      "Firestore-backed recording history and practice metrics",
+    ],
+    tech: [
+      "React.js",
+      "daisyUI",
+      "Node.js",
+      "Express.js",
+      "Google Drive API",
+      "Firebase Firestore",
+      "Google OAuth",
+    ],
+    github: "https://github.com/chaitanya-92/Munnicato",
+    live: "https://munnicato.vercel.app/",
+    category: "personal",
+  },
+  {
+    title: "Root Lab",
+    subtitle: "Android Build & Signing Automation (In Development)",
+    description: "A work-in-progress Android engineering platform for independently configuring, building, signing and verifying KernelSU and KernelSU Next Manager APKs.",
+    highlights: [
+      "Independent build architecture for KernelSU and KernelSU Next managers",
+      "APK configuration, build automation, signing and verification research",
+      "Upstream source pinning and reproducible build workflow design",
+      "Android bootloader and manager compatibility research",
+    ],
+    tech: [
+      "Android",
+      "KernelSU",
+      "KernelSU Next",
+      "GitHub Actions",
+      "CI/CD",
+      "APK Signing",
+    ],
+    github: "https://github.com/chaitanya-92/rootlab",
+    live: "",
+    category: "personal",
+  },
   {
   title: 'ShieldShare',
   subtitle: 'Secure Temporary File Sharing Platform',
