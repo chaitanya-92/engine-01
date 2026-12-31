@@ -287,61 +287,6 @@ export const projects: Project[] = [
     category: 'personal',
   },  
   {
-    title: 'Collaborative Cadence',
-    subtitle: 'Music Collaboration Platform',
-    
-    description:
-      'A collaborative platform that enables artists to work together in real time, securely share media, and manage creative workflows.',
-    highlights: [
-      'Real-time chat and collaboration using WebSockets',
-      'Secure media upload and file sharing',
-      'Role-based access control for collaborators',
-      'Project-based collaboration spaces',
-      'Content moderation and reporting system',
-      'Versioned file management for creative assets',
-      'Notification system for collaboration updates',
-    ],
-    tech: [
-      'React.js',
-      'Node.js',
-      'Express.js',
-      'WebSockets',
-      'JWT Authentication',
-      'Media Storage & Handling',
-      'REST APIs',
-    ],
-    github: TEMP_LINK,
-    live: 'https://github.com/chaitanya-92/collborativecadence',
-    category: 'personal',
-  },
-  {
-    title: 'Beyond Limit',
-    subtitle: 'Inclusive Job Portal',
-    description:
-      'An inclusive job platform designed to connect specially-abled job seekers with employers through accessible, personalized, and secure hiring experiences.',
-    highlights: [
-      'Accessible resume builder with guided onboarding flows',
-      'Personalized job discovery with dynamic filters and search',
-      'Admin dashboard with real-time analytics and moderation tools',
-      'Secure authentication and role-based access control',
-      'WCAG-compliant UI with accessibility-first design',
-      'Employer verification and job approval workflows',
-    ],
-    tech: [
-      'React.js',
-      'Node.js',
-      'Express.js',
-      'PostgreSQL',
-      'JWT Authentication',
-      'Role-Based Access Control (RBAC)',
-      'Recharts',
-      'REST APIs',
-    ],
-    github: 'https://github.com/chaitanya-92/collborativecadence',
-    live: TEMP_LINK,
-    category: 'personal',
-  },
-  {
     title: 'Pathology Lab Management System',
     subtitle: 'Healthcare Management System',
     description:
