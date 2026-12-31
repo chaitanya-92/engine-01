@@ -328,6 +328,29 @@ export const projects: Project[] = [
     github: TEMP_LINK,
     live: 'http://relativepathlab.site/',
     category: 'client',
-  }
-  
+  },
+  {
+    title: 'Custom Android Root Managers',
+    subtitle: 'Freelance Android Development',
+    description:
+      'Freelance development and customization of multiple Android root managers based on open-source KernelSU projects, including branding, build configuration and APK signing.',
+    highlights: [
+      'Customized multiple Android root manager projects for client requirements',
+      'Worked with KernelSU-based Android managers and upstream source repositories',
+      'Configured automated build workflows and managed build dependencies',
+      'Implemented APK signing and artifact delivery using CI/CD workflows',
+      'Troubleshot build failures and maintained project-specific configurations',
+    ],
+    tech: [
+      'Android',
+      'KernelSU',
+      'KernelSU Next',
+      'GitHub Actions',
+      'CI/CD',
+      'APK Signing',
+    ],
+    github: 'https://github.com/chaitanya-92/rootlab',
+    live: '',
+    category: 'client',
+  },
 ];
