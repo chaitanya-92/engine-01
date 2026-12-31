@@ -71,11 +71,29 @@ export const techStack: TechCategory[] = [
 
 export const experiences: Experience[] = [
   {
-    company: 'St. Fox Consultancy',
-    role: 'AI + Full-Stack Engineer Intern',
-    type: 'Internship',
-    duration: 'Sep 2025 — Jan 2026',
+    company: 'Stealth Startup',
+    role: 'Full Stack Engineer',
+    type: 'Full-time',
+    duration: 'Jan 2026 — Jul 2026',
     current: true,
+    achievements: [
+      'Worked on Android bootloaders, reverse engineering and kernel-level privilege escalation.',
+      'Developed TempRoot applications targeting a wide range of Android devices.',
+      'Customized KernelSU-based root managers.',
+      'Worked on boot images, APK builds, signing and low-level debugging.',
+    ],
+    skills: [
+      'Android Security',
+      'Reverse Engineering',
+      'Bootloader',
+      'APK Signing',
+    ],
+  },
+  {
+    company: 'St. Fox Consultancy',
+    role: 'AI Engineer',
+    type: 'Full-time',
+    duration: 'Sep 2025 — Jan 2026',
     achievements: [
       'Developed full-stack features using React.js and Node.js for data-driven web applications, focusing on clean UI, reusable components, and scalable frontend architecture.',
       'Built and integrated RESTful APIs using Node.js and Express.js to support dynamic dashboards and real-time data rendering.',
@@ -95,27 +113,6 @@ export const experiences: Experience[] = [
       'JavaScript',
       'Python',
       
-    ],
-  },
-  {
-    company: 'Mulsan Information Technology Pvt. Ltd.',
-    role: 'Software Engineer Intern',
-    type: 'Internship',
-    duration: 'Feb 2025 — Jul 2025',
-    achievements: [
-      'Developed frontend components using React.js and backend services using Node.js for internal and client-facing applications.',
-      'Integrated REST APIs and handled database operations to support core business logic.',
-      'Worked closely with the development team to debug issues, refactor existing code, and improve overall application stability.',
-      'Participated in Agile sprints, stand-ups, and code reviews, gaining hands-on experience with real-world software development workflows.',
-    ],
-    skills: [
-      'React.js',
-      'Node.js',
-      'Express.js',
-      'JavaScript',
-      'MySQL',
-      'Git',
-      'Agile / Scrum',
     ],
   },
 
