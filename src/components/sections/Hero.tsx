@@ -33,30 +33,24 @@ export const Hero = () => {
         </h1>
 
         <p className="text-sm text-retro-gray dark:text-retro-paper/60 mb-6">
-          Applied AI + Full Stack Engineer | {age}
+          Full Stack + AI Engineer | {age}
         </p>
       </div>
 
 
         <div className="space-y-3 text-retro-gray dark:text-retro-paper/80 leading-relaxed max-w-3xl">
           <p>
-            I enjoy building things people actually use.
-            I work across the stack, turning ideas into reliable, real-world web applications.
+            I like building products around real problems, from AI-powered communication tools
+            to Android engineering and automation.
           </p>
 
           <p>
-            I focus on clean code, scalable systems, and practical
+            My work spans
             <span className="font-medium text-retro-black dark:text-retro-cream">
-              {' '}AI-driven features{' '}
-            </span>
-            for modern
-            <span className="font-medium text-retro-black dark:text-retro-cream">
-              {' '}SaaS{' '}
-            </span>
-            and
-            <span className="font-medium text-retro-black dark:text-retro-cream">
-              {' '}web platforms
+              {' '}full-stack development, applied AI, DevOps and Android security{' '}
             </span>.
+            I enjoy taking ideas from concept to a working product, with a focus on usability,
+            reliable systems and continuous learning.
           </p>
         </div>
 
