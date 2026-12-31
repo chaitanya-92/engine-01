@@ -34,7 +34,7 @@ export const Card = ({ exp, index }: Props) => {
         </div>
 
         <p className="text-sm text-retro-gray dark:text-retro-paper/60 mb-3">
-          {exp.company} · {exp.duration}
+          {exp.company} · {exp.type} · {exp.duration}
         </p>
 
         <p className="text-sm text-retro-gray dark:text-retro-paper/70 line-clamp-2">
