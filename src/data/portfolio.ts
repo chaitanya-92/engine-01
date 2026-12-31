@@ -19,6 +19,7 @@ export const techStack: TechCategory[] = [
       { name: 'Next.js' },
       { name: 'Tailwind CSS' },
       { name: 'shadcn/ui' },
+      { name: 'daisyUI' },
       { name: 'Framer Motion' },
     ],
   },
@@ -53,8 +54,8 @@ export const techStack: TechCategory[] = [
       { name: 'Prompt Engineering' },
       { name: 'Pandas & NumPy' },
       { name: 'scikit-learn' },
-      { name: 'TensorFlow (Basics)' },
-      { name: 'PyTorch (Basics)' },
+      { name: 'TensorFlow' },
+      { name: 'PyTorch' },
     ],
   },
   {
